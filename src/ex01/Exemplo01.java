@@ -1,3 +1,5 @@
+package ex01;
+
 import java.util.stream.IntStream;
 
 public class Exemplo01 {
